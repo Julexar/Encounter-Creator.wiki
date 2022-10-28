@@ -8,7 +8,7 @@
 >
 >            --name {Insert Name} - Change the name of the Encounter
 >
->            --party add/rem --name/id {Insert Character Name/ID} - Adds/Removes a Character
+>            --party {Insert Party name} - Links a party to the Encounter
 >
 >            --cr min/max {Insert min/max CR} - Change the min/max CR of the Monsters in the Encounter
 >
@@ -27,6 +27,8 @@
 >            --overwrite true/false - Specifies if the old loot table should be replaced
 >
 >        --submit - Finishes the encounter creation and creates Monsters as well as a Handout for loot
+>
+>        --reset - Resets the encounter to the default
 
 `!monster` - Pulls up the Monster Menu
 
@@ -106,16 +108,6 @@
 >
 >                --add {Insert Bonus action name} - adds a bonus action
 >
->                    --desc {Insert Desc} - Sets the description
->
->                    --dmg {Insert damage dice} --type {Insert damage type} - Sets the damage (and damage type)
->
->                    --atk true/false - toggles attack and sets range and to hit
->
->                        Required when true:
->
->                        --range {Insert range} --tohit {Insert number}
->
 >                --rem {Insert Bonus action name} - removes a bonus action
 >
 >            --actions - Pulls up the Action Editor
@@ -131,16 +123,6 @@
 >                    --setdmg {Insert damage dice} --type {Insert damage type} - Sets the damage and damage type of an Action
 >
 >                --add {Insert Action name} - adds an action
->
->                    --desc {Insert Desc} - Sets the description
->
->                    --dmg {Insert damage dice} --type {Insert damage type} - Sets the damage and damage type
->
->                    --atk true/false - toggles attack and sets range and to hit
->
->                        Required when true:
->
->                        --range {Insert range} --tohit {Insert number}
 >
 >                --rem {Insert action name} - removes an action
 >
@@ -172,16 +154,6 @@
 >
 >                --add {Insert Leg. Action name} - Adds a legendary action
 >
->                    --desc {Insert Desc} - Sets the description
->
->                        --dmg {Insert damage dice} --type {Insert damage type} - Sets the damage and damage type
->
->                        --atk true/false - toggles attack and sets range and to hit
->
->                            Required when true:
->
->                            --range {Insert range} --tohit {Insert number}
->
 >                --rem {Insert Leg. Action name} - Removes a legendary action
 >
 >            --mythic_actions - pulls up the mythic action editor
@@ -198,16 +170,6 @@
 >
 >                --add {Insert Leg. Action name} - Adds a mythic action
 >
->                    --desc {Insert Desc} - Sets the description
->
->                        --dmg {Insert damage dice} --type {Insert damage type} - Sets the damage and damage type
->
->                        --atk true/false - toggles attack and sets range and to hit
->
->                            Required when true:
->
->                            --range {Insert range} --tohit {Insert number}
->
 >                --rem {Insert Leg. Action name} - Removes a mythic action
 >
 >        --reset - Resets the monster to the defaults
@@ -217,6 +179,8 @@
 >    `--new {Insert Name}` - creates a new Party
 >
 >    `--{Insert Party name}` - Selects a Party
+>
+>        --setname {Insert Name} - Sets the name of the Party
 >
 >        --add --name/id {Insert Character Name/ID} - Adds a Character to the Party
 >
