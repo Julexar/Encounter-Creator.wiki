@@ -1,9 +1,9 @@
 `!enc` - Pulls up the Encounter Menu
 
 >    `--create {Insert Name}` - Creates an Encounter and pulls up the Edit Menu
-
+> 
 >    `--{Insert Name/Number}` - Shows the specifics of an Encounter by Name/Number
-
+> 
 >        --edit - Edit a specific Encounter
 >
 >            --name {Insert Name} - Change the name of the Encounter
@@ -27,8 +27,10 @@
 >            --overwrite true/false - Specifies if the old loot table should be replaced
 >
 >        --submit - Finishes the encounter creation and creates Monsters as well as a Handout for loot
+> 
+>        --delete - Deletes the encounter
 >
->        --reset - Resets the encounter to the default
+>    `--reset` - Resets the encounter to the default
 
 `!monster` - Pulls up the Monster Menu
 
