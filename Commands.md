@@ -8,29 +8,39 @@
 >
 >            --name {Insert Name} - Change the name of the Encounter
 >
->            --party {Insert Party name} - Links a party to the Encounter
+>            --party {Insert Party name} - Selects a Party
+>
+>                --add/rem --name/id {Insert Character Name/ID} - Adds/Removes a Character
 >
 >            --cr min/max {Insert min/max CR} - Change the min/max CR of the Monsters in the Encounter
 >
->            --monsters add/rem {Insert Monster Name} - Adds/Removes a Monster
+>            --monster - Edits a Monster
 >
->            --monster {Insert Monster Name} - Pulls up the Monster Editor
+>                --add/rem {Insert existing Monster Name} - Adds/Removes a Monster
 >
->                (check !monster under edit for further options)
+>                --{Insert existing Monster Name} - Edits a Monster inside the Encounter
 >
->            --loot add {Insert Item Name} --val {Insert Item value} - Adds an item to the loot table
+>            --loot - Edits Loot Table
 >
->            --loot rem {Insert Item Name} - Removes an item from the loot table
+>                --add {Insert Item Name} --val {Insert Item value} - Adds an item to the loot table
 >
->        --loot gen {Insert amount} --minrare {Insert minimum rarity} --maxrare {Insert maximum rarity} - Generates a loot table
+>                --rem {Insert Item Name} - Removes an item from the loot table
+>
+>                --{Insert existing Item Name} - Edits an Item inside the Encounter
+>
+>        --genloot {Insert amount} --minrare {Insert minimum rarity} --maxrare {Insert maximum rarity} - Generates a loot table
 >
 >            --overwrite true/false - Specifies if the old loot table should be replaced
+>
+>        --loot - Shows the Loot Table
+>
+>        --monsters - Shows a list of all Monsters
 >
 >        --submit - Finishes the encounter creation and creates Monsters as well as a Handout for loot
 > 
 >        --delete - Deletes the encounter
 >
->    `--reset` - Resets the encounter to the default
+>    `--reset` - Resets all Encounters
 
 `!monster` - Pulls up the Monster Menu
 
