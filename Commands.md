@@ -157,4 +157,4 @@
 >            --magic {0/1/2/3} - Edits the magic bonus of the Item Attack
 >            --confirm - Confirms the edits and applies them
 
-_* view the [Wiki](https://github.com/Julexar/encounter-creator/wiki) for Options_
+_* view the [Wiki](https://github.com/Julexar/Encounter-Creator/wiki/Options) for Options_
