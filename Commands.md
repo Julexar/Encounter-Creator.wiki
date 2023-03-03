@@ -1,4 +1,4 @@
-## Encounter Commands
+# Encounter Commands
 `!enc` - Pulls up the Encounter Menu
 > `--create` {Insert Name} - Creates an Encounter and pulls up the Edit Menu
 > 
@@ -25,7 +25,7 @@
 >            --delete - Deletes the Encounter
 >    `--reset` - Resets the encounter to the default
 
-## Monster Commands
+# Monster Commands
 `!monster` - Pulls up the Monster Menu
 >    `--new {Insert Monster name}` - Creates a new Monster
 > 
@@ -119,7 +119,7 @@
 >        --del - Deletes the Monster
 >        --reset - Resets the monster to the defaults
 
-## Party Commands
+# Party Commands
 `!party` - pulls up the Party Menu
 >    `--new {Insert Name}` - creates a new Party
 > 
@@ -132,7 +132,7 @@
 >            --cancel - Cancels the Deletion
 >        --setname {Insert Name} - Sets the Name of the Party
 
-## Loot Commands
+# Loot Commands
 `!loot` - Pulls up the Loot Menu
 >    `--new {Insert Item Name}` - Creates a new Item on the Loot Table
 > 
