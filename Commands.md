@@ -136,10 +136,10 @@
 `!loot` - Pulls up the Loot Menu
 >    `--new {Insert Item Name}` - Creates a new Item on the Loot Table
 > 
->        --value {Insert Number} - Sets the value of the Item
->        --desc {Insert Text} - Sets the description of the Item
->        --rarity {Insert Rarity} - Sets the rarity of the Item
->        --type {Insert Item Type} - Sets the Type of the Item - view the [Wiki](https://github.com/Julexar/encounter-creator/wiki) for Options
+>        --value {Insert Number} - Sets the Value of the Item
+>        --desc {Insert Text} - Sets the Description of the Item
+>        --rarity {Insert Rarity} - Sets the Rarity* of the Item
+>        --type {Insert Item Type} - Sets the Type* of the Item
 >    `--rem {Insert Item Name}` - Removes an Item from the Loot Table
 > 
 >    `--{Insert Item Name}` - Views a specific Item
